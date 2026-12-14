@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 6. Таймер, popup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Основной блок по центру страницы -->
+    <div class="timer-card">
+        <div class="label">ТЕКУЩЕЕ ВРЕМЯ</div>
+        <div class="clock-display" id="current-time">00:00:00</div>
+        
+        <!-- Кнопка, которая превращается в обратный отсчет -->
+        <button class="action-btn" id="main-btn">Установить таймер</button>
+    </div>
+
+    <!-- Модальное окно (скрыто по умолчанию) -->
+    <div class="modal-overlay hidden" id="modal">
+        <div class="modal-window">
+            <button class="close-btn" id="close-modal">&times;</button>
+            <h2 class="modal-title">УСТАНОВИТЬ ТАЙМЕР</h2>
+            
+            <label for="seconds-input" class="input-label">Количество секунд</label>
+            <input type="text" id="seconds-input" placeholder="60" maxlength="4">
+            
+            <button class="start-btn" id="start-btn">СТАРТ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
