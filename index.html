@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Котировки Мосбиржи</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>📈 Котировки Мосбиржи</h1>
+    
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="sidebar-title">КОМПАНИИ</div>
+        <div id="company-list" class="company-list">
+          <div class="loading">Загрузка с Мосбиржи...</div>
+        </div>
+      </aside>
+
+      <main class="chart-area">
+        <div class="chart-wrapper">
+          <canvas id="myChart"></canvas>
+        </div>
+        <div id="date-range" class="date-range">Ожидание данных...</div>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
