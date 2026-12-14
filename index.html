@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мои финансы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Мои финансы</h1>
+
+    <div class="filters">
+      <div class="filter-group">
+        <label for="typeFilter">Тип:</label>
+        <select id="typeFilter">
+          <option value="all">Все</option>
+          <option value="income">Доход</option>
+          <option value="expense">Расход</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="categoryFilter">Категория:</label>
+        <select id="categoryFilter">
+          <option value="all">Все</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="dateFrom">Дата от:</label>
+        <input type="date" id="dateFrom">
+      </div>
+
+      <div class="filter-group">
+        <label for="dateTo">Дата до:</label>
+        <input type="date" id="dateTo">
+      </div>
+
+      <button id="resetBtn" class="reset-btn">Сбросить</button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <table>
+      <thead>
+        <tr>
+          <th data-sort="date">Дата <span class="sort-icon"></span></th>
+          <th data-sort="type">Тип <span class="sort-icon"></span></th>
+          <th data-sort="category">Категория <span class="sort-icon"></span></th>
+          <th data-sort="description">Описание <span class="sort-icon"></span></th>
+          <th data-sort="amount">Сумма <span class="sort-icon"></span></th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+
+    <div class="summary">
+      <div>Доходы: <span id="totalIncome" class="income-text">0 ₽</span></div>
+      <div>Расходы: <span id="totalExpense" class="expense-text">0 ₽</span></div>
+      <div>Баланс: <span id="balance">0 ₽</span></div>
+      <div>Операций: <span id="totalCount">0</span></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
